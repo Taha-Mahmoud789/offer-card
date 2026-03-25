@@ -1,0 +1,147 @@
+/* ================================
+   GOOGLE FONT
+================================ */
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+/* ================================
+   RESET / GLOBAL (* selector)
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================================
+   GENERAL TAG STYLES
+================================ */
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: #0d192b;
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+img {
+  width: 100%;
+}
+
+/* ================================
+   REUSABLE / UTILITY CLASSES
+================================ */
+
+/* Text Colors */
+.text-primary {
+  color: #00fff7;
+}
+
+.text-muted {
+  color: #8bacda;
+}
+
+.text-white {
+  color: #ffffff;
+}
+
+/* ================================
+   CARD COMPONENT
+================================ */
+.offer-card {
+  width: 280px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #14253d;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+/* ================================
+   IMAGE
+================================ */
+.img-wrapper img {
+  border-radius: 10px;
+}
+
+/* ================================
+   TEXT CONTENT
+================================ */
+.heading {
+  margin: 15px 0 10px;
+  font-size: 18px;
+}
+
+.desc {
+  color: #8bacda;
+  font-size: 14px;
+}
+
+/* ================================
+   META (FLOAT LAYOUT)
+================================ */
+.meta {
+  margin-top: 15px;
+  overflow: hidden; /* clear floats */
+}
+
+.price-wrapper {
+  float: left;
+}
+
+.time-wrapper {
+  float: right;
+}
+
+.price-wrapper img,
+.time-wrapper img {
+  display: inline-block;
+  width: 14px;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+.price,
+.time-left {
+  display: inline-block;
+  vertical-align: middle;
+}
+.price {
+  display: inline;
+  color: #00fff7;
+}
+
+.time-left {
+  display: inline;
+  color: #8bacda;
+}
+
+/* ================================
+   FOOTER (INLINE-BLOCK)
+================================ */
+.footer-wrapper {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #2f415b;
+}
+
+.avatar {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.avatar img {
+  width: 30px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+}
+
+.footer-wrapper .desc {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.username {
+  color: #ffffff;
+}
